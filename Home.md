@@ -150,18 +150,18 @@ void Update()
 지금까지 우리는 음료제작 교육에 대해서 살펴보았습니다. 다음으로는 음료제작과정이 아닌 주문을 받고 계산하는 방법, 그리고 돌발상황이 일어날 수 있는 컴플레인 상황들을 포함하고 있는 서비스 교육 컨텐츠를 살펴 보겠습니다.
 서비스 교육 컨텐츠는 주문 받기, 주문 메뉴가 나왔을 때, 주문이 까다로울 때, 이물질이 들어갔을 때, 주문을 잘못 받았을 때, 포스기 사용하는 방법 등 크게 6가지로 구성되어 있습니다.
 
-![](https://drive.google.com/open?id=0ByulzJ8fp_0lQnRkUFNXcmhMVWs)
+![](https://drive.google.com/uc?id=0ByulzJ8fp_0lQnRkUFNXcmhMVWs)
 
 서비스 교육 컨텐츠를 실행하기 위해서 Service Education 이라는 슬라이드를 바라봅니다. 
 슬라이드를 들어가는 방법은 위에서 설명해 드린 화면전환 알고리즘의 원리로 동일하게 실행합니다. 
 그 다음에는 주문을 받는 ‘order’ 파트와 돌발상황에 대한 ‘complain’ 파트가 있습니다. 자신이 원하는 파트를 선택하여 들어갑니다. 자신이 원하는 파트를 선택을 하게 되면 you tube 채널로 연결이 되어서 바로 해당하는 영상을 볼 수 있게 됩니다.
 
-![](https://drive.google.com/open?id=0ByulzJ8fp_0ldXgxbDRjYWRBc0k)
+![](https://drive.google.com/uc?id=0ByulzJ8fp_0ldXgxbDRjYWRBc0k)
 
 화면과 같이 해당 영상이 핸드폰을 구글 카드보드안에 결합하면 360화면으로 재생이 됩니다.
 해당 서비스 교육 영상들은 손님들을 어떻게 대하는지를 중점으로 소개합니다. You tube 를 통하여 영상을 시청한 후에는 다시 본 어플리케이션으로 돌아와서 해당 영상에 대한 교육 확인으로 간단한 퀴즈 문제를 풀게 됩니다. 4지선다로 한 서비스 교육 당 총 3문제로 이루어져 있습니다. 
 
-![](https://drive.google.com/open?id=0ByulzJ8fp_0lXzV4TEhWYXBHMWc)
+![](https://drive.google.com/uc?id=0ByulzJ8fp_0lXzV4TEhWYXBHMWc)
 
 문제를 모두 푼 후에는 바로 정답이 나오게 되고, 자신의 현재 수준을 알려 줍니다. 만약 일정 문제를 통과하지 못하는 경우에는 교육에 대한 패널티로 재수강해야 하는 규정이 있습니다. 물론 모두 문제를 맞추고 통과를 해도 자유롭게 반복 교육을 지원합니다. 
 
